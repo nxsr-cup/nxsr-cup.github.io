@@ -195,7 +195,7 @@ h3 {
 /* members */
 .member-groups {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 .member-group {
@@ -214,6 +214,15 @@ h3 {
   font-weight: 500;
   color: var(--muted);
 }
+
+.member { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+.member-head { display: flex; align-items: baseline; gap: 10px; }
+.member-name { font-family: var(--font-en); font-weight: 700; font-size: 17px; }
+.member-role { font-size: 12px; color: var(--muted); }
+.member-comment { flex-basis: 100%; margin: 0; font-size: 14px; color: var(--muted); }
+.member-links { display: flex; gap: 14px; font-family: var(--font-en); font-size: 14px; }
+.member-links a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.member-links a:hover { color: var(--paper); border-bottom-color: var(--accent); }
 
 /* placeholders: あとで差し替える目印 */
 .todo {
